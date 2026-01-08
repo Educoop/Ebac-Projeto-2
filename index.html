@@ -5,18 +5,17 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Lista Telefonica</title>
     <link rel="stylesheet" href="./style.css">
-    <script src="./main.js"></script>
 </head>
-<div class="conteiner">
-    <body>
+<body>
+    <div class="container">
         <header> 
             <h1>Lista Telefonica</h1>
         </header>
 
-        <form action="">
-            <input type="text" placeholder = "Qual é o seu nome?" id= "ImputNome">
-            <input type="number" placeholder = "Qual é o seu numero?" id= "ImputNumero">
-            <input type="submit" value = "Cadastrar" id = "ImputEnviar">
+        <form id='form-listaTelefonica'>
+            <input type="text" placeholder = " Qual é o seu nome?" id= "InputNome" required>
+            <input type="tel" placeholder = " Qual é o seu numero?" id= "InputNumero" required>
+            <input type="submit" value = "Cadastrar" id = "InputEnviar">
         </form>
 
         <table>
@@ -27,10 +26,14 @@
                 </tr>
             </thead>
             <tbody>
-                
+                <tr>
+                    <td>---</td>
+                    <td>---</td>
+                </tr>
             </tbody>
         </table>
-    </body>
-</div>
+    </div>
+    <script src="./main.js"></script>
+</body>
 
 </html>
